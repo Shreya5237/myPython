@@ -1,0 +1,12 @@
+print("Hello World!")
+str="vanga makka and python is easy"
+print(str)
+print(str[0])
+print(str[1:5])
+print(str[4:])
+print(str[-1])
+print(str[-1:-5])
+print(str[4:9:1])
+print(str*2)
+print(str + " is fun")
+print(str, "is more fun")
